@@ -1,0 +1,32 @@
+# Netlify / Cloudflare Pages
+/                     /en                       301
+/index.php            /en                       301
+/contact_us.php       /en/contact               301
+/en/                  /en                       301
+/en/services/         /en/services              301
+/fr                    /en                       301
+/fr/                   /en                       301
+/fr/*                  /en/:splat                301
+# Old service slugs → new pages. The full map is in .htaccess (the live host).
+/:lang/devis                         /:lang/contact                         301
+/devis                               /en/contact                            301
+/:lang/terms                         /:lang/contact                         301
+/:lang/privacy                       /:lang/contact                         301
+/:lang/legal/*                       /:lang/contact                         301
+/terms                               /en/contact                            301
+/privacy                             /en/contact                            301
+/:lang/villes/doha                  /:lang/blog/agence-web-doha-oran-constantine  301
+/:lang/villes/oran                   /:lang/blog/agence-web-doha-oran-constantine  301
+/:lang/villes/constantine            /:lang/blog/agence-web-doha-oran-constantine  301
+/:lang/villes/:city                  /:lang/agence                          301
+/:lang/projects                      /:lang/realisations                    301
+/:lang/projects/skoda-factory        /:lang/realisations/skoda-imdes        301
+/:lang/projects/az-fulfillment       /:lang/realisations/az-fulfillment     301
+/:lang/projects/ondefoc              /:lang/realisations/ondefoc            301
+/:lang/projects/:slug                /:lang/realisations                    301
+/:lang/services/application-mobile-gcc      /:lang/services/developpement-application-mobile-gcc  301
+/:lang/services/developpement-logiciel-gcc  /:lang/services/logiciel-sur-mesure-gcc  301
+/:lang/services/agence-digitale-doha           /:lang/agence                301
+/:lang/blog/agence-vs-freelance-gcc         /:lang/blog/meilleure-agence-developpement-gcc  301
+/:lang/blog/creer-application-mobile-gcc-guide  /:lang/blog/lancer-application-mobile-gcc  301
+/:lang/blog/creer-site-web-professionnel-doha-2026 /:lang/blog/prix-site-web-gcc  301

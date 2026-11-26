@@ -1,0 +1,88 @@
+# Apache / cPanel hosting (use instead of _redirects)
+Options -MultiViews
+RewriteEngine On
+
+# Force HTTPS + no www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://codexmena.com%{REQUEST_URI} [L,R=301]
+
+RewriteRule ^$ /en [L,R=301]
+RewriteRule ^index\.php$ /en [L,R=301,NC]
+RewriteRule ^contact_us\.php$ /en/contact [L,R=301,NC]
+RewriteRule ^contact\.php$ /en/contact [L,R=301,NC]
+RewriteRule ^about\.php$ /en/agence [L,R=301,NC]
+RewriteRule ^portfolio\.php$ /en/realisations [L,R=301,NC]
+RewriteRule ^services\.php$ /en/services [L,R=301,NC]
+
+# Old site (the 2026 SPA) → current pages. New URLs are not in this list.
+# Locale-less paths land on English.
+RewriteRule ^fr/?$ /en [L,R=301]
+RewriteRule ^fr/(.+)$ /en/$1 [L,R=301]
+RewriteRule ^(en|ar)/devis(\.html)?/?$ /$1/contact [R=301,L,QSA]
+RewriteRule ^devis(\.html)?/?$ /en/contact [R=301,L,QSA]
+RewriteRule ^(en|ar)/(terms|privacy)(\.html)?/?$ /$1/contact [R=301,L,QSA]
+RewriteRule ^(en|ar)/legal/(terms|privacy)(\.html)?/?$ /$1/contact [R=301,L,QSA]
+RewriteRule ^(terms|privacy)(\.html)?/?$ /en/contact [R=301,L,QSA]
+RewriteRule ^legal/.+ /en/contact [R=301,L,QSA]
+
+RewriteRule ^(en|ar)/services/application-mobile-gcc(\.html)?/?$ /$1/services/developpement-application-mobile-gcc [R=301,L,QSA]
+RewriteRule ^(en|ar)/services/developpement-logiciel-gcc(\.html)?/?$ /$1/services/logiciel-sur-mesure-gcc [R=301,L,QSA]
+RewriteRule ^(en|ar)/services/agence-digitale-doha(\.html)?/?$ /$1/agence [R=301,L,QSA]
+RewriteRule ^services/application-mobile-gcc(\.html)?/?$ /en/services/developpement-application-mobile-gcc [R=301,L,QSA]
+RewriteRule ^services/developpement-logiciel-gcc(\.html)?/?$ /en/services/logiciel-sur-mesure-gcc [R=301,L,QSA]
+RewriteRule ^services/agence-digitale-doha(\.html)?/?$ /en/agence [R=301,L,QSA]
+RewriteRule ^services/(creation-site-web-doha|cloud-devops-gcc|cybersecurite-gcc)(\.html)?/?$ /en/services/$1 [R=301,L,QSA]
+
+RewriteRule ^(en|ar)/villes/(doha|oran|constantine)(\.html)?/?$ /$1/blog/agence-web-doha-oran-constantine [R=301,L,QSA]
+RewriteRule ^(en|ar)/villes/[^/]+(\.html)?/?$ /$1/agence [R=301,L,QSA]
+RewriteRule ^villes/(doha|oran|constantine)(\.html)?/?$ /en/blog/agence-web-doha-oran-constantine [R=301,L,QSA]
+RewriteRule ^villes/[^/]+(\.html)?/?$ /en/agence [R=301,L,QSA]
+
+RewriteRule ^(en|ar)/projects/?$ /$1/realisations [R=301,L,QSA]
+RewriteRule ^(en|ar)/projects/skoda-factory(\.html)?/?$ /$1/realisations/skoda-imdes [R=301,L,QSA]
+RewriteRule ^(en|ar)/projects/(az-fulfillment|ondefoc)(\.html)?/?$ /$1/realisations/$2 [R=301,L,QSA]
+RewriteRule ^(en|ar)/projects/[^/]+(\.html)?/?$ /$1/realisations [R=301,L,QSA]
+RewriteRule ^projects/?$ /en/realisations [R=301,L,QSA]
+RewriteRule ^projects/skoda-factory(\.html)?/?$ /en/realisations/skoda-imdes [R=301,L,QSA]
+RewriteRule ^projects/(az-fulfillment|ondefoc)(\.html)?/?$ /en/realisations/$1 [R=301,L,QSA]
+RewriteRule ^projects/.+ /en/realisations [R=301,L,QSA]
+
+RewriteRule ^(en|ar)/blog/(creer-application-mobile-gcc-guide|delai-mvp-application-gcc|idea-to-mvp-doha)(\.html)?/?$ /$1/blog/lancer-application-mobile-gcc [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/creer-site-web-professionnel-doha-2026(\.html)?/?$ /$1/blog/prix-site-web-gcc [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/(logiciel-sur-mesure-pme-gcc|build-vs-buy-gcc)(\.html)?/?$ /$1/blog/logiciel-sur-mesure-ou-solution-du-marche [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/brief-projet-digital-gcc(\.html)?/?$ /$1/blog/cahier-des-charges-projet-digital [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/(maintenance-application-gcc-pourquoi|chargily-paiements-apps-gcc)(\.html)?/?$ /$1/services/developpement-application-mobile-gcc [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/etudes-de-cas-codex-gcc-2026(\.html)?/?$ /$1/realisations [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/studio-logiciel-vs-agence-web-gcc(\.html)?/?$ /$1/agence [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/comparatif-agences-digitales-doha-2026(\.html)?/?$ /$1/blog/top-agences-developpement-gcc [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/cout-developpement-application-gcc-2026(\.html)?/?$ /$1/blog/agence-developpement-application-mobile-gcc [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/(choose-software-partner-gcc|agence-vs-freelance-gcc)(\.html)?/?$ /$1/blog/meilleure-agence-developpement-gcc [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/(react-native-gcc-startups|react-native-vs-flutter-gcc|offline-first-mobile-apps)(\.html)?/?$ /$1/blog/application-mobile-native-ou-multiplateforme [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/(cloud-migration-north-africa|ci-cd-doha-teams)(\.html)?/?$ /$1/services/cloud-devops-gcc [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/cybersecurity-sme-gcc(\.html)?/?$ /$1/services/cybersecurite-gcc [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/bilingual-product-ux-gcc(\.html)?/?$ /$1/services/design-ui-ux-gcc [R=301,L,QSA]
+RewriteRule ^(en|ar)/blog/api-integrations-gcc(\.html)?/?$ /$1/services/logiciel-sur-mesure-gcc [R=301,L,QSA]
+RewriteRule ^blog/?$ /en/blog [R=301,L,QSA]
+RewriteRule ^blog/(.+)$ /en/blog/$1 [R=301,L,QSA]
+
+# Clean URLs: /en/contact → fr/contact.html, and drop trailing slashes
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.+)/$ /$1 [L,R=301]
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L]
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+RewriteRule ^ /%1 [L,R=301]
+
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(woff2|js|css|svg|png|jpg|webp|ico)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml text/plain
+</IfModule>

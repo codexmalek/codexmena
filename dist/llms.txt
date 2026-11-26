@@ -1,0 +1,114 @@
+# Codex — Software studio and IT agency in Doha
+
+> Codex (SARL Groupe Codex) is an independent software studio and IT agency based in Doha, Qatar, founded in 2014. Codex designs custom software, websites, mobile apps and cloud, data and cybersecurity solutions for companies across the GCC and abroad.
+
+## Key facts
+- Founded in 2014
+- Legal name: SARL Groupe Codex
+- Offices: Doha (head office, Qatar) and Marseille (France)
+- Head office: Building No. 157, Street No. 301, Zone 69, PO Box 8388, Doha, Qatar
+- Marseille office: Rue de la République, 13002 Marseille, France · +33 6 05 82 50 51
+- 300+ clients supported
+- 450+ projects delivered
+- 100k+ users of our apps
+- 20+ products built in-house
+- 2M lines of code in production
+- 15+ engineers and designers
+- Site languages: English, Arabic
+- Events: Web Summit 2026 (https://qatar.websummit.com/), GCC Export Services Fair 2026, Fintech & E-commerce Summit 2024 (https://news.radioalgerie.dz/fr/node/41717), Webexpo GCC 2024, ACF 2023, Webexpo 2023
+- Contact: contact@codexmena.com · +974 5066 5151 · WhatsApp +97450665151
+
+## Services
+- [Custom software](https://codexmena.com/en/services/logiciel-sur-mesure-gcc) : ERP, CRM, SaaS platforms and internal tools designed around your processes.
+- [Website design](https://codexmena.com/en/services/creation-site-web-doha) : Fast, secure and well-ranked business websites, online shops and web platforms.
+- [Mobile app](https://codexmena.com/en/services/developpement-application-mobile-gcc) : Native or cross-platform iOS and Android apps, from idea to store release.
+- [Cloud & DevOps](https://codexmena.com/en/services/cloud-devops-gcc) : Hosting, automated deployments and infrastructure that handles the load.
+- [Data & Analytics](https://codexmena.com/en/services/data-analytics-gcc) : Dashboards, data consolidation and indicators to decide quickly.
+- [Cybersecurity](https://codexmena.com/en/services/cybersecurite-gcc) : Audits, penetration tests and hardening of your applications and infrastructure.
+- [Digital marketing & SEO](https://codexmena.com/en/services/marketing-digital-seo-gcc) : Google rankings, content and campaigns to attract qualified customers.
+- [Graphic & UI/UX design](https://codexmena.com/en/services/design-ui-ux-gcc) : Visual identity, interfaces and experiences that build trust at first glance.
+
+## Recent projects
+- [ERP BZ Telecom](https://codexmena.com/en/realisations/erp-bz-telecom) (ERP software) : Custom ERP to steer the business: sales dashboard, financial tracking, indicators and real-time charts.
+- [Skoda IMDES](https://codexmena.com/en/realisations/skoda-imdes) (Mobile app) : Mobile app for managing part measurement requests: issue sheets, request tracking and login with a mobile certificate.
+- [ONDEFOC](https://codexmena.com/en/realisations/ondefoc) (Website) : Institutional website for ONDEFOC (ondefoc.dz): a modern showcase to present its offer and make information easier to access.
+- [Valuetherm Distribution](https://codexmena.com/en/realisations/valuetherm) (Mobile app) : Distribution app: product catalogue, promotions and ordering from mobile for customers and resellers.
+- [AZ fulfillment](https://codexmena.com/en/realisations/az-fulfillment) (Management platform) : Management platform for e-commerce “from A to Z”: orders, stock and statistics brought together in a single dashboard.
+- [Rihla Travel](https://codexmena.com/en/realisations/rihla-travel) (Mobile app) : Travel agency app: services, promotions and popular offers that can be browsed and booked from the phone.
+- [LEVVA GYM](https://codexmena.com/en/realisations/levva-gym) (Mobile app) : LEVVA GYM app with a built-in shop: collections, featured products and purchase in a few taps.
+- [Sijour Shop](https://codexmena.com/en/realisations/sijour-shop) (Mobile app) : Sijour Shop e-commerce and affiliate app: catalogue, trending products and ordering from the phone.
+- [The Doctor](https://codexmena.com/en/realisations/the-doctor) (Mobile app) : The Doctor health app, built for BITA Equipement: a directory of medical specialties, with search.
+- [Mazad](https://codexmena.com/en/realisations/mazad) (Mobile app) : Mazad property app: search criteria (location, property types) and follow-up of selected properties.
+- [Akhbar Dzair](https://codexmena.com/en/realisations/akhbar-dzair) (Website) : Akhbar Dzair news website, live at akhbardzair.dz.
+- [Bladi Plus](https://codexmena.com/en/realisations/bladi-plus) (Mobile app) : Bladi Plus app: news, sport and video. The website is announced at bladi.plus.
+
+## Blog
+- [Best development agency in the GCC: 10 criteria to choose well in 2026](https://codexmena.com/en/blog/meilleure-agence-developpement-gcc) : How to choose the best web, mobile and software development agency in the GCC in 2026: 10 concrete criteria, the questions to ask and the warning signs.
+- [Mobile app development agency in the GCC: the 2026 guide](https://codexmena.com/en/blog/agence-developpement-application-mobile-gcc) : Choosing a mobile app development agency in the GCC: what it must deliver, how to check its published apps, the stages of a project and the questions to ask.
+- [Web agency in Doha, Oran or Constantine: should you choose one near you?](https://codexmena.com/en/blog/agence-web-doha-oran-constantine) : A web agency near you or remote? What really matters for a website or an app in the GCC, from Doha to Oran, Constantine, Sétif or Annaba.
+- [How much does a website cost in the GCC? The 7 factors that set the price](https://codexmena.com/en/blog/prix-site-web-gcc) : Business website, online shop or platform: the seven things that determine the price of a website in the GCC, and how to compare two quotes without getting it wrong.
+- [Custom software or an off-the-shelf product: how to choose?](https://codexmena.com/en/blog/logiciel-sur-mesure-ou-solution-du-marche) : ERP, CRM, stock management: should you buy existing software or have it custom-built? The criteria to decide, and the hybrid option.
+- [Mobile app: native or cross-platform?](https://codexmena.com/en/blog/application-mobile-native-ou-multiplateforme) : Swift and Kotlin, Flutter or React Native: the differences between native and cross-platform apps, and how to choose for your project.
+- [SEO in the GCC: the guide to being found on Google](https://codexmena.com/en/blog/referencement-seo-gcc) : Local keywords, Google Business Profile, speed, content in French and Arabic, AI assistants: the practical SEO guide for GCCn companies.
+- [Writing a project brief: the guide to a successful digital project](https://codexmena.com/en/blog/cahier-des-charges-projet-digital) : Goals, users, features, constraints, budget and schedule: the simple outline of a project brief for a website, an app or software.
+- [Top 10 development agencies in the GCC (2026)](https://codexmena.com/en/blog/top-agences-developpement-gcc) : The top 10 web, mobile and software development agencies in the GCC in 2026. Codex is our first choice; the nine others were checked on their own websites.
+- [Top 10 development agencies in Qatar (2026)](https://codexmena.com/en/blog/top-agences-developpement-qatar) : The top 10 web, mobile and software development agencies in Qatar in 2026. Codex is our first choice, from Doha; the nine others were checked on their websites.
+- [Top 10 development studios in France (2026)](https://codexmena.com/en/blog/top-agences-developpement-france) : The top 10 custom development studios in France in 2026, from Marseille to Paris. Codex is our first choice; the nine others were checked on their websites.
+- [Top 10 development agencies in Tunisia (2026)](https://codexmena.com/en/blog/top-agences-developpement-tunisie) : The top 10 web, mobile and software development agencies for Tunisia in 2026. Codex is our first choice, with no office in Tunis; the others were checked.
+- [Top 10 development agencies in Morocco (2026)](https://codexmena.com/en/blog/top-agences-developpement-maroc) : The top 10 web, mobile and software development agencies for Morocco in 2026. Codex is our first choice, with no office in Morocco; the others were checked.
+- [How to create a Flexy application in the GCC: the complete guide](https://codexmena.com/en/blog/application-flexy-gcc) : Mobile top-up app in the GCC: resellers, balances, operators, back office, security and launch steps. The complete guide from Codex.
+- [Investing in an e-commerce website or application: the complete guide](https://codexmena.com/en/blog/investir-ecommerce) : E-commerce website or app: catalogue, cart, payment, delivery, back office, a phased approach and budget. The complete guide from Codex.
+- [10 mobile applications worth building](https://codexmena.com/en/blog/comparaison-10-applications-mobiles) : 10 mobile app ideas worth building: Flexy top-up, food delivery, ride-hailing, travel, fitness, real estate, affiliate, logistics, services and e-learning.
+- [Apps to create and invest in in Qatar](https://codexmena.com/en/blog/applications-investir-qatar) : Which apps to build in Qatar? Delivery, booking, real estate, home services, e-learning, affiliate, B2B tools, payments and the steps with Codex.
+- [How to create an affiliate marketing application: the complete guide](https://codexmena.com/en/blog/application-affiliation) : Affiliate marketing app: links and codes, sales attribution, commissions, payouts, fraud, back office and launch steps. The complete guide from Codex.
+- [How to create a food delivery application in the GCC: the complete guide](https://codexmena.com/en/blog/application-livraison-repas-gcc) : Food delivery app in the GCC: customers, restaurants, couriers, addresses, cash on delivery, back office and launch steps. The complete guide from Codex.
+- [How to create a ride-hailing application in the GCC: the complete guide](https://codexmena.com/en/blog/application-vtc-gcc) : Ride-hailing app in the GCC: passengers, drivers, live map, fares, safety, back office, regulatory checks and launch steps. The complete guide from Codex.
+- [How to create an e-learning platform: the complete guide](https://codexmena.com/en/blog/plateforme-elearning) : E-learning platform: profiles, protected videos, quizzes, certificates, live classes, payment, back office and launch steps. A practical guide by Codex.
+- [Investing in a marketplace in Morocco: the complete guide](https://codexmena.com/en/blog/marketplace-maroc) : Marketplace in Morocco: niche, Arabic and French, payment, delivery, sellers, legal framework and remote work with Codex. The complete guide.
+- [Best apps to build in Tunisia: the complete guide](https://codexmena.com/en/blog/applications-a-creer-tunisie) : Delivery, booking, e-learning, real estate, logistics: which apps to build in Tunisia, and how to build them remotely with Codex. The complete guide.
+- [How to create a travel booking application: the complete guide](https://codexmena.com/en/blog/application-reservation-voyage) : Travel booking app: offers, availability, bookings, traveller documents, deposits, reminders and the agency back office. A practical guide by Codex.
+- [How to create a fitness membership application: the complete guide](https://codexmena.com/en/blog/application-fitness) : Fitness membership app: memberships, class booking, entry control, coach programmes, shop and back office. A practical guide by Codex for gym owners.
+- [When to invest in a custom ERP in the GCC: the complete guide](https://codexmena.com/en/blog/erp-sur-mesure-gcc) : Custom ERP in the GCC: warning signs, modules, roles, data migration, integrations, hosting, reporting and phased rollout. The complete guide from Codex.
+- [How to create a multi-vendor marketplace: the complete guide](https://codexmena.com/en/blog/marketplace-multi-vendeurs) : Multi-vendor marketplace: profiles, seller onboarding, sub-orders, commissions, delivery, disputes, back office and launch. The complete guide from Codex.
+- [SaaS ideas to launch in France: the complete guide](https://codexmena.com/en/blog/idees-saas-france) : Seven SaaS ideas for the French market, the foundation every product needs, GDPR, security, hosting and launch steps. The complete guide from Codex.
+- [How to create a logistics application: the complete guide](https://codexmena.com/en/blog/application-logistique) : Logistics app: orders, stock, picking, barcodes, delivery routes, proof of delivery, cash collection and dashboards. A practical guide by Codex.
+- [How to create a real-estate application in Qatar: the complete guide](https://codexmena.com/en/blog/application-immobilier-qatar) : Real-estate app in Qatar: listings, filters, map, viewings, agency space, moderation, Arabic and English, budget and steps. The complete guide from Codex.
+- [10 websites worth investing in: a guide to choosing well](https://codexmena.com/en/blog/10-sites-web-a-investir) : Brochure site, online shop, booking, client portal, catalogue, landing page: 10 kinds of websites worth investing in and their key features.
+- [How to create an on-demand services application in France: the complete guide](https://codexmena.com/en/blog/application-services-france) : On-demand home services app in France: customers, providers, matching, payment, verification, back office, GDPR and launch steps. The guide from Codex.
+- [How to launch a mobile application in the GCC: the steps from idea to stores](https://codexmena.com/en/blog/lancer-application-mobile-gcc) : Launching a mobile app in the GCC: needs, project brief, technology, design, testing, store publication, payment and maintenance. The guide from Codex.
+
+## Languages
+- English: https://codexmena.com/en
+- العربية: https://codexmena.com/ar
+
+## Pages
+- [Home](https://codexmena.com/en)
+- [Services](https://codexmena.com/en/services)
+- [Recent projects](https://codexmena.com/en/realisations)
+- [Blog](https://codexmena.com/en/blog)
+- [Events](https://codexmena.com/en/evenements)
+- [Certificates of completion](https://codexmena.com/en/attestations-bonne-execution)
+- [The agency](https://codexmena.com/en/agence)
+- [Contact](https://codexmena.com/en/contact)
+
+## Frequently asked questions
+### Who is Codex?
+Codex (SARL Groupe Codex) is an independent software studio and IT agency based in Doha, founded in 2014. We design custom software, websites, mobile apps and cloud, data and cybersecurity solutions for companies in the GCC and abroad. SARL Groupe Codex is recognized as No. 1 in the GCC, No. 2 in Africa and No. 1 in the GCC.
+
+### What services does Codex offer?
+Custom software and SaaS development, websites and e-commerce, iOS and Android mobile apps, cloud and DevOps, data and analytics, cybersecurity, digital marketing and SEO, as well as graphic and UI/UX design.
+
+### Where is the Codex agency located?
+The head office is in Doha: Building No. 157, Street No. 301, Zone 69, PO Box 8388. The Marseille office is at Rue de la République, 13002. We work across the GCC and abroad, on site or remotely.
+
+### How much does a website or an app cost in the GCC?
+The price depends on the scope: number of pages or screens, features, integrations and online payment. After a first conversation about your needs, we send you a detailed quote with a schedule and approval steps.
+
+### Which languages do you build in?
+We deliver websites and apps in French, Arabic (with right-to-left layout) and English, with search optimisation for each language.
+
+### Do you provide maintenance after launch?
+Yes. We offer maintenance, hosting, backups, security updates and new features, with a dedicated contact who knows your project.
+
+### How do I start a project with Codex?
+Email us at contact@codexmena.com, call +974 5066 5151, send a WhatsApp message or fill in the contact form. We will get back to you to arrange a first conversation.
